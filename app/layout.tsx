@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Netra — Jyotish Birth Charts',
-  description: 'Generate your Vedic astrology (Jyotish) birth chart',
+  description: 'Generate precise Vedic astrology (Jyotish) birth charts from your birth details.',
 };
 
 export default function RootLayout({
@@ -14,18 +14,19 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <header style={{ borderBottom: '1px solid #222', padding: '1rem 0' }}>
-          <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            <a href="/" style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--accent)' }}>
+        <header className="header">
+          <div className="container header-inner">
+            <a href="/" className="logo-link">
+              <img src="/logo.svg" alt="Netra" className="logo-icon" />
               Netra
             </a>
             <nav>
-              <a href="/chart" style={{ marginLeft: '1rem' }}>Create Chart</a>
-              <a href="/api/auth/signin" style={{ marginLeft: '1rem' }}>Sign In</a>
+              <a href="/chart">Create Chart</a>
+              <a href="/api/auth/signin">Sign In</a>
             </nav>
           </div>
         </header>
-        <main className="container">{children}</main>
+        <main>{children}</main>
       </body>
     </html>
   );
