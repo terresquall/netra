@@ -1,3 +1,5 @@
+import SolarEye from '../components/SolarEye';
+
 export default function Home() {
   return (
     <section className="hero">
@@ -22,7 +24,9 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-visual">
-          <img src="/logo.svg" alt="Netra logo" className="hero-logo" />
+          <div className="solar-eye-wrapper">
+            <SolarEye />
+          </div>
         </div>
       </div>
     </section>
